@@ -41,9 +41,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-## 📷 Demo
 
-Add screenshots or a short demo video here.
 
 ## 👨‍💻 Author
 
